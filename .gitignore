@@ -1,0 +1,17 @@
+node_modules/
+.env
+package-lock.json
+session/
+auth/
+creds.json
+store.json
+# Archivos de base de datos local (NO SUBIR)
+database.json
+economy.json
+numeros.json
+cuentas.json
+personajes.json
+timers.json
+settings.json
+mods.json
+files/
